@@ -1,0 +1,1 @@
+Each iPhone 15 case is crafted with high-quality materials that ensure durability without adding bulk to your device. Our cases are lightweight, grip-friendly, and precisely cut to fit the iPhone 15 perfectly—offering seamless access to all buttons, ports, and camera lenses. With raised edges around the screen and camera module, you get extra protection where it matters the most.
